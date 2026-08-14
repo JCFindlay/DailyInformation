@@ -1,0 +1,19 @@
+topics:
+  - "time series"
+  - forecasting
+  - "anomaly detection"
+  - "linear programming"
+  - "convex optimization"
+  - MILP
+  - OR-Tools
+  - Gurobi
+  - combinatorics
+  - LLM
+
+limits:
+  hn: 5
+  huggingface: 1
+
+hn:
+  min_points: 50
+  window_hours: 24

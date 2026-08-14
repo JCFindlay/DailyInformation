@@ -1,0 +1,142 @@
+{
+  "hits": [
+    {
+      "objectID": "49085666",
+      "title": "Zig's Incremental Compilation Internals",
+      "url": "https://mlugg.co.uk/posts/incremental-compilation-internals/",
+      "author": "garyhtou",
+      "points": 274,
+      "num_comments": 268,
+      "created_at": "2026-07-28T15:46:45Z",
+      "created_at_i": 1785253605
+    },
+    {
+      "objectID": "49058993",
+      "title": "The relay market powering token resellers and fraud",
+      "url": "https://vectoral.com/blog/token-relay-market",
+      "author": "mlenhard",
+      "points": 209,
+      "num_comments": 136,
+      "created_at": "2026-07-26T15:17:06Z",
+      "created_at_i": 1785079026
+    },
+    {
+      "objectID": "49036136",
+      "title": "3GPP Version 19",
+      "url": "https://www.3gpp.org/specifications-technologies/releases/release-19",
+      "author": "mlhpdx",
+      "points": 40,
+      "num_comments": 11,
+      "created_at": "2026-07-24T14:23:39Z",
+      "created_at_i": 1784903019
+    },
+    {
+      "objectID": "49229067",
+      "title": "Delta Passed on Starlink Wi-Fi. United and Virgin Atlantic Are Seeing the Payoff",
+      "url": "https://www.inc.com/connor-jewiss/delta-passed-on-starlinks-fast-in-flight-wi-fi-united-and-virgin-atlantic-are-already-seeing-the-payoff/91387025",
+      "author": "mlindner",
+      "points": 9,
+      "num_comments": 0,
+      "created_at": "2026-08-09T06:58:16Z",
+      "created_at_i": 1786258696
+    },
+    {
+      "objectID": "49098645",
+      "title": "Are Kalshi MLB Game Winner Prices Accurate?",
+      "url": "https://www.zhinit.dev/blog/mlb_game_winners_analysis",
+      "author": "zhinit",
+      "points": 4,
+      "num_comments": 0,
+      "created_at": "2026-07-29T15:16:40Z",
+      "created_at_i": 1785338200
+    },
+    {
+      "objectID": "49010782",
+      "title": "Show HN: Cactus Hybrid: We taught Gemma 4 to know when it's wrong",
+      "url": "https://github.com/cactus-compute/cactus-hybrid",
+      "author": "HenryNdubuaku",
+      "points": 191,
+      "num_comments": 44,
+      "created_at": "2026-07-22T17:56:29Z",
+      "created_at_i": 1784742989,
+      "story_text": "A small, on-device model is fast and private, but sometimes wrong, but frontier models are getting expensive pretty fast. So, we post-trained Gemma 4 E2B to know when it&#x27;s wrong. Every response comes with a confidence score between 0 and 1.<p>We extended the model with a 68k params probe layer (LayerNorm, low-rank projection, attention pooling, small MLP head) which reads one intermediate layer during decoding and predicts p(wrong).<p>Across 12 hold-out benchmarks spanning text, vision and audio, the probe averages 0.814 AUROC vs 0.549 for token entropy."
+    },
+    {
+      "objectID": "49172936",
+      "title": "Launch HN: EdotEnv (YC S26) – Quant Trading RL Envs to Teach LLMs Research",
+      "url": "https://edotenv.com/",
+      "author": "Mzzzzz",
+      "points": 39,
+      "num_comments": 34,
+      "created_at": "2026-08-04T18:36:02Z",
+      "created_at_i": 1785868562,
+      "story_text": "self-improving RL environments from Quant Trading workflows.<p>In our environments, we give LLMs a quant trading workflow and evaluate their performance on out-of-sample data: build predictive features&#x2F; models, design a portfolio, backtest strategies, adapt continuously to market regimes.<p>Quant workflows are essentially applied ML research, long-horizon planning and continual learning."
+    },
+    {
+      "objectID": "49109663",
+      "title": "Show HN: Local text, image, video, music and 3D from one CLI, no Python",
+      "url": "https://github.com/sawfwair/mere-run",
+      "author": "sawfwair",
+      "points": 16,
+      "num_comments": 7,
+      "created_at": "2026-07-30T13:25:04Z",
+      "created_at_i": 1785417904,
+      "story_text": "mere.run is a local first inference runtime built around an installable CLI.<p>It&#x27;s native swift on MLX, no python, PyTorch, diffusers for inference. For text lanes with GGUF it uses llama.cpp and for a&#x2F;v muxing its FFmpeg."
+    },
+    {
+      "objectID": "49299102",
+      "title": "AI Model Atlas – visualizing populations of ML models as interconnected 3D graph",
+      "url": "https://run.cosmograph.app/public/ca9fd1ad-fe83-4238-8b69-b707c633aef0",
+      "author": "bj-rn",
+      "points": 6,
+      "num_comments": 0,
+      "created_at": "2026-08-14T14:22:39Z",
+      "created_at_i": 1786717359
+    },
+    {
+      "objectID": "49209498",
+      "title": "Show HN: Lefts – a domain specific language for building creative ML models",
+      "url": "https://nsmat.github.io/lefts/",
+      "author": "niksmather",
+      "points": 6,
+      "num_comments": 0,
+      "created_at": "2026-08-07T12:38:54Z",
+      "created_at_i": 1786106334,
+      "story_text": "Lefts is a small domain specific language for applied machine learning modelling. It is aimed at anyone that builds predictive models for a living and wants to focus on reasoning about model behaviour and building creative architectures, and not on building train&#x2F;test pipelines or worrying about data leakage."
+    },
+    {
+      "objectID": "49066175",
+      "title": "Ask HN: Does the tech industry require deterministic ML training?",
+      "author": "Swapnopam",
+      "points": 4,
+      "num_comments": 0,
+      "created_at": "2026-07-27T07:29:26Z",
+      "created_at_i": 1785137366,
+      "story_text": "Hey, I was wondering whether the tech industries require deterministic ML training or is non-determinism acceptable? In more specific domains like medical device certification or autonomous vehicle safety validation or financial model auditing, I feel like whether two training runs producing bit-identical models is critical."
+    },
+    {
+      "objectID": "49171335",
+      "title": "ArXiv",
+      "author": "fred123123",
+      "points": 5,
+      "num_comments": 1,
+      "created_at": "2026-08-04T16:39:50Z",
+      "created_at_i": 1785861590,
+      "story_text": "Every single day there are like 1000 new articles published in the arxiv on ML. What percentage of this is slop, what percentage is already known. Does nobody think is is crazy"
+    },
+    {
+      "objectID": "49062088",
+      "title": "Ask HN: What's the best hands-on path to learn ML inference infrastructure?",
+      "author": "censor5",
+      "points": 7,
+      "num_comments": 3,
+      "created_at": "2026-07-26T20:28:13Z",
+      "created_at_i": 1785097693,
+      "story_text": "I&#x27;m a backend engineer with 8+ years of experience. I&#x27;m trying to move towards ML inference infrastructure: model serving, batching, etc."
+    }
+  ],
+  "nbHits": 13,
+  "hitsPerPage": 50,
+  "page": 0,
+  "query": "ML"
+}

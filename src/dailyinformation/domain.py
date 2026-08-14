@@ -29,6 +29,7 @@ class Digest:
 class Watchlist:
     tickers: list[str]
 
+def build_digest(feed_items: tuple[FeedItem, ...], now: dt.datetime) -> Digest:
 
-def build_digest() -> Digest:
-    return Digest()
+    return Digest(now, feed_items)
+    
